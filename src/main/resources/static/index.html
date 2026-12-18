@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Isla del Tesoro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <nav class="rail" aria-label="Secciones">
+    <button class="nav-btn" data-go="inicio">Inicio</button>
+    <button class="nav-btn" data-go="libros">Libros</button>
+    <button class="nav-btn" data-go="revistas">Revistas</button>
+    <button class="nav-btn" data-go="usuarios">Usuarios</button>
+    <button class="nav-btn" data-go="prestamos">Préstamos</button>
+    <button class="nav-btn" data-go="devoluciones">Devoluciones</button>
+    <button class="nav-btn" data-go="historial">Historial</button>
+  </nav>
+
+  <div class="contenido">
+    <header class="topbar">
+      <div class="marca">
+        <span class="logo titulo">La Isla del Tesoro</span>
+        <span class="logo-sub">Sistema de gestión de biblioteca</span>
+      </div>
+      <div class="topbar-der">
+        <span class="chip-fecha" id="fechaHoy"></span>
+        <button class="btn" data-go="prestamos">Nuevo préstamo</button>
+      </div>
+    </header>
+    <main class="main">
+      <div id="app"></div>
+    </main>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+  <script src="/js/app.js"></script>
+</body>
+</html>

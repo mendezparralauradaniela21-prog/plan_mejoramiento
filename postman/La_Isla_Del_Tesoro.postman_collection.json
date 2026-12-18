@@ -1,0 +1,34 @@
+{
+  "info": {
+    "name": "La Isla del Tesoro - API REST",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Dashboard Resumen",
+      "request": { "method": "GET", "url": "http://localhost:8080/api/dashboard" }
+    },
+    {
+      "name": "Listar Libros",
+      "request": { "method": "GET", "url": "http://localhost:8080/api/libros" }
+    },
+    {
+      "name": "Crear Libro",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\"titulo\":\"El Principito\",\"autor\":\"Antoine de Saint-Exupery\",\"categoria\":\"Ficcion\",\"anioPublicacion\":1943}" },
+        "url": "http://localhost:8080/api/libros"
+      }
+    },
+    {
+      "name": "Registrar Prestamo",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\"usuarioId\":1,\"materialId\":1,\"fechaPrestamo\":\"2026-12-18\",\"fechaPrevistaDevolucion\":\"2026-12-25\"}" },
+        "url": "http://localhost:8080/api/prestamos"
+      }
+    }
+  ]
+}

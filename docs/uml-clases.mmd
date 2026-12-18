@@ -1,0 +1,41 @@
+classDiagram
+    class Material {
+        <<abstract>>
+        -Long id
+        -String titulo
+        -EstadoMaterial estado
+        +getTipoMaterial()* String
+        +marcarComoPrestado()
+        +marcarComoDisponible()
+    }
+    class Libro {
+        -String autor
+        -String categoria
+        -Integer anioPublicacion
+    }
+    class Revista {
+        -String editorial
+        -String edicion
+        -LocalDate fechaPublicacion
+    }
+    class Usuario {
+        -Long id
+        -String numeroIdentificacion
+        -String nombreCompleto
+        -String correo
+        -String telefono
+        -EstadoUsuario estado
+    }
+    class Prestamo {
+        -Long id
+        -Usuario usuario
+        -Material material
+        -LocalDate fechaPrestamo
+        -LocalDate fechaPrevistaDevolucion
+        -LocalDate fechaRealDevolucion
+        -EstadoPrestamo estado
+    }
+    Material <|-- Libro
+    Material <|-- Revista
+    Usuario "1" --> "0..*" Prestamo
+    Material "1" --> "0..*" Prestamo
